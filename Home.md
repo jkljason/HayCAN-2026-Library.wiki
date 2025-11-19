@@ -5,7 +5,7 @@ This is the HayCAN 2026 Library Wiki, which lists how we interpret the addresses
 # Domains 🔴 
 The biggest update for our 2026 CAN rover protocol is to group not by devices, but by **domains**. 
 
-We classify 3 domains - Power, Motor, and Peripheral Domains. Any device that identifies as belonging to a domain must implement all packets belonging to that domain's API.
+We classify 3 domains - Power 🔋, Motor 💨, and Peripheral 🥽 Domains. Any device that identifies as belonging to a domain must implement all packets belonging to that domain's API.
 
 Any device can belong to any combination of the above domains, which will be indicated by a 1 for that bit. Any “master” (only the Jetson at the moment) will belong to no domains. 
 
@@ -20,9 +20,9 @@ The UUID’s will be assigned according to the following convention. This is a p
 
 | First 3 bits | Device Types, 4 bits (up to 15 devices per type) |
 |:----------:|:------------:|
-| 0x0X        | b            |
-| 0x1X    | centered     |
-| 0x2X        | b            |
+| 0x0X        | Master           |
+| 0x1X    | High Priority Reserve |
+| 0x2X        | Power Distro / Battery Management Boards            |
 | 0x3X    | centered     |
 | 0x4X        | b            |
 | 0x5X    | centered     |
