@@ -22,12 +22,12 @@ The UUID’s will be assigned according to the following convention. This is a p
 |:----------:|:------------:|
 | 0x0X        | Master           |
 | 0x1X    | High Priority Reserve |
-| 0x2X        | Power Distro / Battery Management Boards            |
-| 0x3X    | centered     |
-| 0x4X        | b            |
-| 0x5X    | centered     |
-| 0x6X        | b            |
-| 0x7X    | centered     |
+| 0x2X        | Power Distro / Battery Management Boards |
+| 0x3X    | BLDC Motor Boards |
+| 0x4X        | DC Motor Boards   |
+| 0x5X    | Sensor Boards|
+| 0x6X        | Misc.           |
+| 0x7X    | Low Priority Reserve|
 
 # Command ID 🟢 
 
