@@ -26,8 +26,11 @@ The UUID’s will be assigned according to the following convention. This is a p
 | 0x3X    | BLDC Motor Boards |
 | 0x4X        | DC Motor Boards   |
 | 0x5X    | Sensor Boards|
-| 0x6X        | Misc.           |
+| 0x6X        | Miscellaneous   |
 | 0x7X    | Low Priority Reserve|
+
+> Examples: Jetson = 0x01 | BMS = 0x21 | Chassis Power Distro = 0x22
+
 
 # Command ID 🟢 
 
