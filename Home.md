@@ -1,4 +1,4 @@
-Welcome to the HayCAN-2026-Library wiki! (Name tentative)
+This is the HayCAN 2026 Library Wiki, which lists how we interpret the addresses and data packets transmitted by the CAN communication protocol.
 
 [Picture of CAN Packet, color coded]
 
