@@ -18,7 +18,17 @@ When sending a message to an individual device, it will only check the UUID bits
 # UUID 🔵 
 The UUID’s will be assigned according to the following convention. This is a purely organizational concept. Note lower groups are higher priority as 0s win arbitration in the CAN protocol.
 
-[picture of table]
+| First 3 bits | Device Types, 4 bits (up to 15 devices per type) |
+|:----------:|:------------:|
+| 0x0X        | b            |
+| 0x1X    | centered     |
+| 0x2X        | b            |
+| 0x3X    | centered     |
+| 0x4X        | b            |
+| 0x5X    | centered     |
+| 0x6X        | b            |
+| 0x7X    | centered     |
+
 # Command ID 🟢 
 
 [Command ID breakdown picture, 1 bit ACK request, 7 bit packetID]
